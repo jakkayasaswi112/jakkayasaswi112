@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Yasaswi 👋
 
-<!--
-**jakkayasaswi112/jakkayasaswi112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently pursuing my B.Tech in Information Technology and undergoing AI training at **Calibo AI Academy**.
 
-Here are some ideas to get you started:
+I'm interested in Artificial Intelligence and Data Analytics. I also enjoy learning how business ideas can be transformed into practical solutions using technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A little about me
+
+- 🎓 B.Tech – Information Technology
+- 🤖 Currently undergoing AI training at Calibo AI Academy
+- 📊 Interested in Data Analytics and exploring data
+- 💡 Learning Digital Business Innovation Methodology (DBIM)
+- 💻 Practicing Python, SQL and other technologies
+- 🌱 Learning new concepts through hands-on activities and projects
+
+### Things I'm Learning
+
+- Python Programming
+- Generative AI
+- Prompt Engineering
+- Data Analytics
+- SQL and Excel
+- Digital Business Innovation Methodology (DBIM)
+- Machine Learning fundamentals
+
+### What I Enjoy
+
+I like exploring new technologies, understanding real-world problems and finding ways to solve them.
+
+I'm currently working on improving my technical knowledge and gaining practical experience through projects and continuous learning.
+
+### Let's Connect
+
+- GitHub: https://github.com/jakkayasaswi112
+- LinkedIn: Add your LinkedIn profile URL here
+
+Thanks for visiting my profile! 😊
