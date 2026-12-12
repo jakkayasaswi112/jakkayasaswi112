@@ -32,6 +32,5 @@ I'm currently working on improving my technical knowledge and gaining practical 
 ### Let's Connect
 
 - GitHub: https://github.com/jakkayasaswi112
-- LinkedIn: Add your LinkedIn profile URL here
-
+- LinkedIn: https://www.linkedin.com/in/yasaswi-jakka-852088356
 Thanks for visiting my profile! 😊
